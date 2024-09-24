@@ -1,4 +1,4 @@
-The fake zoning tool can be used to provide timer zones for improperly zoned maps
+The fake zoning tool can be used to provide timer zones for improperly zoned maps.
 
 As an admin with the `@css/root` flag, type `!addrespawnpos`, `!addstartzone`, `!addendzone`, and `!savezones`
 
