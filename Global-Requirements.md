@@ -3,7 +3,7 @@
 
 `sv_airaccelerate 150`
 
-`sv_air_max_wishspeed 30`
+`sv_air_max_wishspeed 30` OR `37.41`
 
 `sv_friction 5.2`
 
