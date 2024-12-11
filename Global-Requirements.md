@@ -1,7 +1,7 @@
 # Required Cvars
 `sv_accelerate 10`
 
-`sv_airaccelerate 150`
+`sv_airaccelerate 150` OR `1000`
 
 `sv_air_max_wishspeed 30` OR `37.41`
 
@@ -11,7 +11,9 @@
 
 `sv_ladder_scale_speed 1`
 
-`sv_maxspeed 320`
+`sv_maxspeed 420`
+
+`sharptimer_max_start_speed 420`
 
 `sv_staminajumpcost 0`
 
