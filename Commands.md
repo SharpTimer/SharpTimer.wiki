@@ -12,6 +12,9 @@
 - `!jumpstats` - toggle jumpstats
 - `!hideweapon` - hides player weapon
 - `!fov [x]` - sets fov
+- `!wr` - prints top 10 world records for global servers
+- `!replaywr [1-10]` - replays specified world record
+- `!gpoints` - prints top 10 global points
 - `!(m)top` - prints top 10 players on map
 - `!points`/`!top10` - prints top points
 - `!topbonus`/`!btop` [bonus] - prints top 10 players on bonus
