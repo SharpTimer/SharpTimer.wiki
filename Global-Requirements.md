@@ -1,7 +1,7 @@
 # Required Cvars
 `sv_accelerate 10`
 
-`sv_airaccelerate 150` OR `1000`
+`sv_airaccelerate 150` (for surf) OR `1000` (for bhop)
 
 `sv_air_max_wishspeed 30` OR `37.41`
 
