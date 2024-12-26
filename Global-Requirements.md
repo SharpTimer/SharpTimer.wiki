@@ -29,7 +29,7 @@
 
 `sharptimer_enable_checkpoint_verification true`
 
-##StripperCS2 must not be enabled on the current map
+## StripperCS2 must not be enabled on the current map
 
 # API Key
 ## To access global, you will need to acquire an API Key. For now, just message rc :)
