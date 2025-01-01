@@ -1,4 +1,5 @@
 # Required Cvars
+## StripperCS2 must not be enabled on the current map
 `sv_accelerate 10`
 
 `sv_airaccelerate 150` (for surf) OR `1000` (for bhop)
@@ -29,7 +30,5 @@
 
 `sharptimer_enable_checkpoint_verification true`
 
-## StripperCS2 must not be enabled on the current map
-
 # API Key
-## To access global, you will need to acquire an API Key. For now, just message rc :)
+## https://st-global.net/apply
