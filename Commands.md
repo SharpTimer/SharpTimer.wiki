@@ -2,8 +2,8 @@
 - `!replaypb` - replay your last pb
 - `!replay(sr)` - replay server map record
 - `!replaytop [1-10]` - replay a top 10 server map record
-- `!replayb(onus) [1-10]` - replay a top 10 server bonus record
-- `!replayb(onus)pb` - replay your bonus pb
+- `!replayb(onus) [rank] [bonus]` - replay a top 10 server bonus record
+- `!replayb(onus)pb [bonus]` - replay your bonus pb
 - `!stop(replay)` - stop the current replay
 - `!(st)help` - prints all commands for the player
 - `!hud` - toggle the timer hud
